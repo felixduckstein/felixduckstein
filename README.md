@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **felixduckstein/felixduckstein** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### Felix Duckstein
+B.Eng. Candidate in Electrical Engineering
+
+---
+
+#### Current Status
+Starting dual studies in Electrical Engineering. My focus lies on building a strong foundation in hardware-near programming and analytical problem-solving.
+
